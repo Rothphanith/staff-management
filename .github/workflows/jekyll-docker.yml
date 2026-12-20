@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Directory</title>
+</head>
+<body>
+  <header>
+    <h1>Staff Directory</h1>
+    <p>Battambang, Cambodia</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Staff Summary</h2>
+      <dl>
+        <dt>Total staff</dt>
+        <dd>6</dd>
+        <dt>Active</dt>
+        <dd>4</dd>
+        <dt>On leave</dt>
+        <dd>1</dd>
+        <dt>Inactive</dt>
+        <dd>1</dd>
+      </dl>
+    </section>
+
+    <table>
+      <caption>Sample staff members</caption>
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Job title</th>
+          <th scope="col">Department</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Alex Morgan</th>
+          <td>Administrative Officer</td>
+          <td>Administration</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <th scope="row">Sophea Chan</th>
+          <td>English Teacher</td>
+          <td>Teaching</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <th scope="row">Dara Kim</th>
+          <td>IT Support Officer</td>
+          <td>Technology</td>
+          <td>On leave</td>
+        </tr>
+        <tr>
+          <th scope="row">Lina Sok</th>
+          <td>Finance Assistant</td>
+          <td>Finance</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <th scope="row">Rith Heng</th>
+          <td>Primary School Teacher</td>
+          <td>Teaching</td>
+          <td>Inactive</td>
+        </tr>
+        <tr>
+          <th scope="row">Maly Chea</th>
+          <td>School Administrator</td>
+          <td>Administration</td>
+          <td>Active</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
